@@ -1,0 +1,10 @@
+node_modules/
+config.env
+.env
+.env.*
+!.env.example
+*.log
+
+# User uploaded profile images
+/Back-end/public/img/users/*
+!/Back-end/public/img/users/default.jpg.jpg

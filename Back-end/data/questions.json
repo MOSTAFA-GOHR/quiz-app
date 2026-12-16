@@ -1,0 +1,182 @@
+[
+  {
+    "question": "What does HTML stand for?",
+    "options": [
+      "Hyper Text Markup Language",
+      "High Text Machine Language",
+      "Hyper Transfer Markup Language",
+      "Home Tool Markup Language"
+    ],
+    "correctAnswer": "Hyper Text Markup Language",
+    "category": "HTML",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which HTML element is used to create a hyperlink?",
+    "options": [
+      "<link>",
+      "<a>",
+      "<href>",
+      "<url>"
+    ],
+    "correctAnswer": "<a>",
+    "category": "HTML",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which CSS property changes the text color?",
+    "options": [
+      "font-style",
+      "background-color",
+      "color",
+      "text-decoration"
+    ],
+    "correctAnswer": "color",
+    "category": "CSS",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which CSS layout system is designed primarily for one-dimensional layouts?",
+    "options": [
+      "CSS Grid",
+      "Flexbox",
+      "Float",
+      "Position"
+    ],
+    "correctAnswer": "Flexbox",
+    "category": "CSS",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which JavaScript keyword declares a block-scoped variable that can be reassigned?",
+    "options": [
+      "const",
+      "let",
+      "static",
+      "final"
+    ],
+    "correctAnswer": "let",
+    "category": "JavaScript",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What does Array.prototype.map() return?",
+    "options": [
+      "The original array only",
+      "A single number",
+      "A new array",
+      "An object"
+    ],
+    "correctAnswer": "A new array",
+    "category": "JavaScript",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What does Promise.all() do when one of its input promises rejects?",
+    "options": [
+      "Waits for every promise to fulfill and then resolves",
+      "Rejects as soon as an input promise rejects",
+      "Automatically retries the rejected promise",
+      "Converts the rejection into an empty array"
+    ],
+    "correctAnswer": "Rejects as soon as an input promise rejects",
+    "category": "JavaScript",
+    "difficulty": "hard"
+  },
+  {
+    "question": "Which React hook is used to manage local component state?",
+    "options": [
+      "useEffect",
+      "useRef",
+      "useState",
+      "useMemo"
+    ],
+    "correctAnswer": "useState",
+    "category": "React",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Why should React list elements have a key prop?",
+    "options": [
+      "To add CSS automatically",
+      "To help React identify elements between renders",
+      "To make every component state global",
+      "To prevent all re-renders"
+    ],
+    "correctAnswer": "To help React identify elements between renders",
+    "category": "React",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the main purpose of useEffect in React?",
+    "options": [
+      "To define component props",
+      "To perform side effects in a component",
+      "To create CSS classes",
+      "To replace every useState call"
+    ],
+    "correctAnswer": "To perform side effects in a component",
+    "category": "React",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is Node.js?",
+    "options": [
+      "A JavaScript runtime",
+      "A relational database",
+      "A CSS framework",
+      "A browser extension"
+    ],
+    "correctAnswer": "A JavaScript runtime",
+    "category": "Node.js",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which Node.js module provides file system operations?",
+    "options": [
+      "http",
+      "path",
+      "fs",
+      "events"
+    ],
+    "correctAnswer": "fs",
+    "category": "Node.js",
+    "difficulty": "easy"
+  },
+  {
+    "question": "In Express.js, what does next(err) normally do inside middleware?",
+    "options": [
+      "Sends a successful response",
+      "Passes control to error-handling middleware",
+      "Restarts the server",
+      "Deletes the request"
+    ],
+    "correctAnswer": "Passes control to error-handling middleware",
+    "category": "Express.js",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which HTTP status code typically indicates that a resource was successfully created?",
+    "options": [
+      "200",
+      "201",
+      "400",
+      "500"
+    ],
+    "correctAnswer": "201",
+    "category": "Express.js",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which MongoDB method returns documents matching a filter?",
+    "options": [
+      "find()",
+      "insertOne()",
+      "deleteOne()",
+      "createIndex()"
+    ],
+    "correctAnswer": "find()",
+    "category": "MongoDB",
+    "difficulty": "easy"
+  }
+]

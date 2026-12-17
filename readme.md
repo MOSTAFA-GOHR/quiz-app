@@ -64,6 +64,7 @@ quiz-app/
 │   ├── src/
 │   ├── index.html
 │   └── package.json
+|── Screenshots
 │
 └── readme.md
 ```

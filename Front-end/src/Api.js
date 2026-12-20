@@ -1,9 +1,8 @@
 import axios from "axios";
 
 const Api = axios.create({
-  baseURL:'http://localhost:3000/api/v1',
-  withCredentials: true
+  baseURL: "https://quiz-app-mostafa-3db0.vercel.app/api/v1",
+  withCredentials: true,
+});
 
-})
-
-export default  Api;
+export default Api;

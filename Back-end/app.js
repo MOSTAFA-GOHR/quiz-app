@@ -7,7 +7,7 @@ const resultRouter = require("./routers/resultsRouter");
 const adminRouter = require("./routers/adminRouter");
 const AppError = require("./utils/AppError");
 const globalErrorHandel = require("./controller/errorController");
-
+const connectDB = require("./utils/connectDB");
 //3party module
 const express = require("express");
 const morgan = require("morgan");
@@ -68,7 +68,14 @@ app.use(
     whitelist: ["category"],
   }),
 );
-
+app.use("/api", async (req, res, next) => {
+  try {
+    await connectDB();
+    next();
+  } catch (err) {
+    next(err);
+  }
+});
 // Api Routes
 app.use("/api/v1/questions", questionRouter);
 app.use("/api/v1/users", usersRouter);

@@ -32,7 +32,10 @@ app.use(
 //cors
 app.use(
   cors({
-    origin: "http://localhost:5173",
+    origin: [
+      "http://localhost:5173",
+      "https://quiz-app-front-end-tau.vercel.app",
+    ],
     credentials: true,
   }),
 );

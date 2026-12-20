@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import Login from "./components/Login";
-import SignUp from "./components/Signup";
+import SignUp from "./components/SignUp";
 import MainPage from "./components/MainPage";
 import Api from "./Api";
 
@@ -26,35 +27,53 @@ function App() {
   }
 
   if (view === "signup") {
-    return <SignUp setView={setView} />;
+    return (
+      <>
+        <SignUp setView={setView} />
+        <SpeedInsights />
+      </>
+    );
   }
 
   if (view === "login") {
-    return <Login setView={setView} />;
+    return (
+      <>
+        <Login setView={setView} />
+        <SpeedInsights />
+      </>
+    );
   }
   if (view === "main") {
-    return <MainPage />;
+    return (
+      <>
+        <MainPage />
+        <SpeedInsights />
+      </>
+    );
   }
   return (
-    <div className="start-app">
-      <h1>Welcome to Quiz App</h1>
-      <button
-        onClick={() => {
-          setView("signup");
-        }}
-        className="btn-sign"
-      >
-        Sign Up
-      </button>
-      <button
-        onClick={() => {
-          setView("login");
-        }}
-        className="btn-log"
-      >
-        Log In
-      </button>
-    </div>
+    <>
+      <div className="start-app">
+        <h1>Welcome to Quiz App</h1>
+        <button
+          onClick={() => {
+            setView("signup");
+          }}
+          className="btn-sign"
+        >
+          Sign Up
+        </button>
+        <button
+          onClick={() => {
+            setView("login");
+          }}
+          className="btn-log"
+        >
+          Log In
+        </button>
+      </div>
+      <SpeedInsights />
+    </>
   );
 }
 

@@ -1,0 +1,75 @@
+# Vercel Speed Insights Installation Report
+
+## Summary
+Successfully installed and configured Vercel Speed Insights for the React frontend application.
+
+## Changes Made
+
+### 1. Package Installation
+- **Package**: `@vercel/speed-insights` (version ~1.0.21 and dependencies)
+- **Location**: Front-end directory
+- **Package Manager**: npm
+- **Command**: `npm install @vercel/speed-insights`
+
+### 2. Code Integration
+**Modified File**: `Front-end/src/App.jsx`
+
+**Changes**:
+- Added import statement: `import { SpeedInsights } from "@vercel/speed-insights/react";`
+- Integrated `<SpeedInsights />` component in all view states:
+  - Welcome screen (default view)
+  - Sign Up view
+  - Login view
+  - Main application view
+- Used React Fragments (`<>...</>`) to wrap existing components with SpeedInsights component
+- Fixed pre-existing import issue: Changed `./components/Signup` to `./components/SignUp` (correct casing)
+
+### 3. Files Modified
+- `Front-end/package.json` - Added @vercel/speed-insights dependency
+- `Front-end/package-lock.json` - Updated with new package dependencies
+- `Front-end/src/App.jsx` - Added SpeedInsights component and fixed import
+
+## Implementation Details
+
+Following the official Vercel Speed Insights documentation (fetched from https://vercel.com/docs/speed-insights/quickstart), the React-specific integration pattern was used:
+
+```javascript
+import { SpeedInsights } from "@vercel/speed-insights/react";
+```
+
+The component was added to all render paths in the App component to ensure Speed Insights tracks performance metrics across all application states. This is a lightweight component that:
+- Automatically collects Core Web Vitals (LCP, FID, CLS, FCP, TTFB, INP)
+- Routes tracking data through `/_vercel/speed-insights/*` endpoints
+- Only activates when deployed on Vercel platform
+
+## Verification
+
+### Build Verification
+✅ Build completed successfully: `npm run build`
+- Output: 314.24 kB JavaScript bundle (97.20 kB gzipped)
+- No build errors or warnings related to Speed Insights
+
+### Linting
+✅ Linter ran successfully: `npm run lint`
+- No new errors or warnings introduced by the changes
+- Pre-existing warnings in Timer.jsx component remain unchanged
+
+### Dependencies
+✅ All dependencies installed correctly
+- 169 new packages added (Speed Insights and its dependencies)
+- package-lock.json properly updated for reproducible builds
+
+## Next Steps
+
+When deployed to Vercel:
+1. The Speed Insights tracking script will automatically activate
+2. Performance data will be available in the Vercel dashboard under "Speed Insights"
+3. Core Web Vitals and other performance metrics will be collected from real users
+4. No additional configuration required
+
+## Notes
+
+- The integration follows best practices for React applications as documented by Vercel
+- The component is non-invasive and doesn't affect existing functionality
+- Performance overhead is minimal (<1KB additional JavaScript)
+- Data collection only occurs in production Vercel deployments

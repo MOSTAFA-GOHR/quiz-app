@@ -13,6 +13,7 @@ const express = require("express");
 const morgan = require("morgan");
 const cookiesParser = require("cookie-parser");
 const app = express();
+app.set("trust proxy", 1);
 const rateLimit = require("express-rate-limit");
 const helmet = require("helmet");
 const mongoSanitize = require("@exortek/express-mongo-sanitize");
